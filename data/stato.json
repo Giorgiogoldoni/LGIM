@@ -1,40 +1,45 @@
 {
  "versione": 2,
  "creato": "2026-10-15",
- "valore": 95.05179012638048,
+ "valore": 94.73567242257616,
  "posizioni": {
+  "XML4.DE": {
+   "unita": 0.527711604020545,
+   "prezzo": 24.020000457763672,
+   "ingresso": "2026-12-01"
+  },
+  "LABL.MI": {
+   "unita": 0.6439192253915864,
+   "prezzo": 16.31599998474121,
+   "ingresso": "2026-12-01"
+  },
   "SP1.MI": {
-   "unita": 1.5116504376845774,
+   "unita": 1.5098553203556673,
    "prezzo": 10.697999954223633,
    "ingresso": "2026-10-15"
   },
-  "DOCT.MI": {
-   "unita": 0.7215240885325886,
-   "prezzo": 15.937999725341797,
-   "ingresso": "2026-10-26"
-  },
   "RIUS.MI": {
-   "unita": 0.6436096640138457,
-   "prezzo": 24.885000228881836,
+   "unita": 0.6429261255628225,
+   "prezzo": 24.19499969482422,
    "ingresso": "2026-11-17"
   },
-  "ECOM.MI": {
-   "unita": 0.6636207266706116,
-   "prezzo": 17.95400047302246,
-   "ingresso": "2026-10-15"
-  },
   "RIEU.MI": {
-   "unita": 0.8363066041742865,
-   "prezzo": 20.389999389648438,
+   "unita": 0.8354996810395944,
+   "prezzo": 19.3439998626709,
    "ingresso": "2026-11-03"
   },
-  "XEON.MI": {
-   "unita": 0.1484626213693218,
-   "prezzo": 150.86180114746094,
-   "ingresso": "2026-11-24"
+  "GLUG.MI": {
+   "unita": 0.5917290372274082,
+   "prezzo": 19.260000228881836,
+   "ingresso": "2026-12-01"
+  },
+  "ECOM.MI": {
+   "unita": 0.6630270335833612,
+   "prezzo": 18.531999588012695,
+   "ingresso": "2026-10-15"
   }
  },
- "ultimo_mensile": "2026-11",
+ "ultimo_mensile": "2026-12",
  "benchmark_base": {
   "IWMO.MI": 103.37999725341797,
   "VNGA80.MI": 45.0099983215332
@@ -103,9 +108,65 @@
    "IWMO.MI": 83.3,
    "VNGA80.MI": 93.87,
    "azione": "SETTIMANALE"
+  },
+  {
+   "data": "2026-12-01",
+   "dati_al": "2026-12-01",
+   "nav": 94.74,
+   "IWMO.MI": 88.75,
+   "VNGA80.MI": 98.13,
+   "azione": "MENSILE"
   }
  ],
  "storico": [
+  {
+   "data": "2026-12-01",
+   "dati_al": "2026-12-01",
+   "azione": "MENSILE",
+   "motivo": "ribilanciamento mensile al target",
+   "movimenti": [
+    {
+     "ticker": "DOCT.MI",
+     "nome": "L&G Healthcare Technology & Innovation UCITS ETF",
+     "azione": "ESCE",
+     "da": 12.9,
+     "a": 0.0,
+     "motivo": "posizione 4, oltre la 3"
+    },
+    {
+     "ticker": "GLUG.MI",
+     "nome": "L&G CLEAN WATER UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 12.0,
+     "motivo": "posizione 2 nella parte satellite"
+    },
+    {
+     "ticker": "LABL.MI",
+     "nome": "L&G Global Brands UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 11.1,
+     "motivo": "posizione 2 nella parte core"
+    },
+    {
+     "ticker": "XEON.MI",
+     "nome": "XEON.MI",
+     "azione": "ESCE",
+     "da": 23.6,
+     "a": 0.0,
+     "motivo": "riallocazione"
+    },
+    {
+     "ticker": "XML4.DE",
+     "nome": "L&G UK Equity UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 13.4,
+     "motivo": "posizione 1 nella parte core"
+    }
+   ]
+  },
   {
    "data": "2026-11-24",
    "dati_al": "2026-11-20",
@@ -475,5 +536,5 @@
    ]
   }
  ],
- "ultima_esecuzione": "2026-11-24"
+ "ultima_esecuzione": "2026-12-01"
 }
