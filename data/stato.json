@@ -1,42 +1,52 @@
 {
  "versione": 2,
  "creato": "2026-10-15",
- "valore": 94.73567242257616,
+ "valore": 96.11976554611256,
  "posizioni": {
-  "XML4.DE": {
-   "unita": 0.527711604020545,
-   "prezzo": 24.020000457763672,
-   "ingresso": "2026-12-01"
+  "RIUS.MI": {
+   "unita": 0.6424011055746278,
+   "prezzo": 24.549999237060547,
+   "ingresso": "2026-11-17"
   },
   "LABL.MI": {
-   "unita": 0.6439192253915864,
-   "prezzo": 16.31599998474121,
+   "unita": 0.547465285213987,
+   "prezzo": 16.257999420166016,
    "ingresso": "2026-12-01"
   },
+  "LGAP.MI": {
+   "unita": 0.613587831665585,
+   "prezzo": 16.062000274658203,
+   "ingresso": "2026-12-08"
+  },
+  "GLUG.MI": {
+   "unita": 0.3995570463911931,
+   "prezzo": 19.558000564575195,
+   "ingresso": "2026-12-01"
+  },
+  "RIEU.MI": {
+   "unita": 0.4688537758298528,
+   "prezzo": 20.2549991607666,
+   "ingresso": "2026-11-03"
+  },
+  "ISPY.MI": {
+   "unita": 0.15742177912595853,
+   "prezzo": 51.5,
+   "ingresso": "2026-12-08"
+  },
   "SP1.MI": {
-   "unita": 1.5098553203556673,
+   "unita": 1.5085538141940935,
    "prezzo": 10.697999954223633,
    "ingresso": "2026-10-15"
   },
-  "RIUS.MI": {
-   "unita": 0.6429261255628225,
-   "prezzo": 24.19499969482422,
-   "ingresso": "2026-11-17"
-  },
-  "RIEU.MI": {
-   "unita": 0.8354996810395944,
-   "prezzo": 19.3439998626709,
-   "ingresso": "2026-11-03"
-  },
-  "GLUG.MI": {
-   "unita": 0.5917290372274082,
-   "prezzo": 19.260000228881836,
+  "XML4.DE": {
+   "unita": 0.48548893172291546,
+   "prezzo": 24.56999969482422,
    "ingresso": "2026-12-01"
   },
-  "ECOM.MI": {
-   "unita": 0.6630270335833612,
-   "prezzo": 18.531999588012695,
-   "ingresso": "2026-10-15"
+  "BIOT.MI": {
+   "unita": 0.5466034078967236,
+   "prezzo": 14.831999778747559,
+   "ingresso": "2026-12-08"
   }
  },
  "ultimo_mensile": "2026-12",
@@ -116,9 +126,89 @@
    "IWMO.MI": 88.75,
    "VNGA80.MI": 98.13,
    "azione": "MENSILE"
+  },
+  {
+   "data": "2026-12-08",
+   "dati_al": "2026-12-04",
+   "nav": 96.12,
+   "IWMO.MI": 90.96,
+   "VNGA80.MI": 98.48,
+   "azione": "SETTIMANALE"
   }
  ],
  "storico": [
+  {
+   "data": "2026-12-08",
+   "dati_al": "2026-12-04",
+   "azione": "SETTIMANALE",
+   "motivo": "scostamento di almeno 5 punti su BIOT.MI, ECOM.MI, ISPY.MI, LGAP.MI, RIEU.MI",
+   "movimenti": [
+    {
+     "ticker": "BIOT.MI",
+     "nome": "L&G PHARMA BREAKTHROUGH UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 8.4,
+     "motivo": "posizione 1 nella parte satellite"
+    },
+    {
+     "ticker": "ECOM.MI",
+     "nome": "L&G ECOMMERCE LOGISTICS UCITS ETF",
+     "azione": "ESCE",
+     "da": 12.8,
+     "a": 0.0,
+     "motivo": "posizione 4, oltre la 3"
+    },
+    {
+     "ticker": "GLUG.MI",
+     "nome": "L&G CLEAN WATER UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 12.0,
+     "a": 8.1,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "ISPY.MI",
+     "nome": "L&G CYBER SECURITY UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 8.4,
+     "motivo": "posizione 2 nella parte satellite"
+    },
+    {
+     "ticker": "LABL.MI",
+     "nome": "L&G Global Brands UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 10.9,
+     "a": 9.3,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "LGAP.MI",
+     "nome": "L&G ASIA PACIFIC EX JAPAN UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 10.3,
+     "motivo": "posizione 3 nella parte core"
+    },
+    {
+     "ticker": "RIEU.MI",
+     "nome": "L&G MSCI Europe Climate Pathway UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 17.6,
+     "a": 9.9,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "XML4.DE",
+     "nome": "L&G UK Equity UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 13.5,
+     "a": 12.4,
+     "motivo": "settimanale"
+    }
+   ]
+  },
   {
    "data": "2026-12-01",
    "dati_al": "2026-12-01",
@@ -536,5 +626,5 @@
    ]
   }
  ],
- "ultima_esecuzione": "2026-12-01"
+ "ultima_esecuzione": "2026-12-08"
 }
