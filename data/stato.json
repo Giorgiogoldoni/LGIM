@@ -1,52 +1,42 @@
 {
  "versione": 2,
  "creato": "2026-10-15",
- "valore": 96.11976554611256,
+ "valore": 92.24840844046507,
  "posizioni": {
+  "GLUG.MI": {
+   "unita": 0.39917276431128745,
+   "prezzo": 19.086000442504883,
+   "ingresso": "2026-12-01"
+  },
   "RIUS.MI": {
-   "unita": 0.6424011055746278,
-   "prezzo": 24.549999237060547,
+   "unita": 0.6417836545938307,
+   "prezzo": 23.440000534057617,
    "ingresso": "2026-11-17"
   },
-  "LABL.MI": {
-   "unita": 0.547465285213987,
-   "prezzo": 16.257999420166016,
-   "ingresso": "2026-12-01"
-  },
-  "LGAP.MI": {
-   "unita": 0.613587831665585,
-   "prezzo": 16.062000274658203,
-   "ingresso": "2026-12-08"
-  },
-  "GLUG.MI": {
-   "unita": 0.3995570463911931,
-   "prezzo": 19.558000564575195,
-   "ingresso": "2026-12-01"
-  },
-  "RIEU.MI": {
-   "unita": 0.4688537758298528,
-   "prezzo": 20.2549991607666,
-   "ingresso": "2026-11-03"
-  },
   "ISPY.MI": {
-   "unita": 0.15742177912595853,
-   "prezzo": 51.5,
+   "unita": 0.15726983613231368,
+   "prezzo": 50.5,
    "ingresso": "2026-12-08"
   },
   "SP1.MI": {
-   "unita": 1.5085538141940935,
-   "prezzo": 10.697999954223633,
+   "unita": 1.507100466513348,
+   "prezzo": 9.883999824523926,
    "ingresso": "2026-10-15"
   },
-  "XML4.DE": {
-   "unita": 0.48548893172291546,
-   "prezzo": 24.56999969482422,
-   "ingresso": "2026-12-01"
+  "RIEU.MI": {
+   "unita": 0.4684026182433128,
+   "prezzo": 19.90399932861328,
+   "ingresso": "2026-11-03"
   },
   "BIOT.MI": {
-   "unita": 0.5466034078967236,
-   "prezzo": 14.831999778747559,
+   "unita": 0.5460759169437432,
+   "prezzo": 14.369999885559082,
    "ingresso": "2026-12-08"
+  },
+  "XEON.MI": {
+   "unita": 0.1957271204766585,
+   "prezzo": 151.11749267578125,
+   "ingresso": "2026-12-15"
   }
  },
  "ultimo_mensile": "2026-12",
@@ -134,9 +124,57 @@
    "IWMO.MI": 90.96,
    "VNGA80.MI": 98.48,
    "azione": "SETTIMANALE"
+  },
+  {
+   "data": "2026-12-15",
+   "dati_al": "2026-12-15",
+   "nav": 92.25,
+   "IWMO.MI": 87.16,
+   "VNGA80.MI": 95.69,
+   "azione": "SETTIMANALE"
   }
  ],
  "storico": [
+  {
+   "data": "2026-12-15",
+   "dati_al": "2026-12-15",
+   "azione": "SETTIMANALE",
+   "motivo": "scostamento di almeno 5 punti su LABL.MI, LGAP.MI, XML4.DE",
+   "movimenti": [
+    {
+     "ticker": "LABL.MI",
+     "nome": "L&G Global Brands UCITS ETF",
+     "azione": "ESCE",
+     "da": 9.4,
+     "a": 0.0,
+     "motivo": "saldo medio non positivo"
+    },
+    {
+     "ticker": "LGAP.MI",
+     "nome": "L&G ASIA PACIFIC EX JAPAN UCITS ETF",
+     "azione": "ESCE",
+     "da": 10.1,
+     "a": 0.0,
+     "motivo": "saldo medio non positivo"
+    },
+    {
+     "ticker": "XEON.MI",
+     "nome": "XEON.MI",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 32.1,
+     "motivo": "quota non assegnata"
+    },
+    {
+     "ticker": "XML4.DE",
+     "nome": "L&G UK Equity UCITS ETF",
+     "azione": "ESCE",
+     "da": 12.5,
+     "a": 0.0,
+     "motivo": "saldo medio non positivo"
+    }
+   ]
+  },
   {
    "data": "2026-12-08",
    "dati_al": "2026-12-04",
@@ -626,5 +664,5 @@
    ]
   }
  ],
- "ultima_esecuzione": "2026-12-08"
+ "ultima_esecuzione": "2026-12-15"
 }
