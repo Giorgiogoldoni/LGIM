@@ -1,47 +1,52 @@
 {
  "versione": 2,
  "creato": "2026-10-15",
- "valore": 92.05509148376888,
+ "valore": 94.9276373104445,
  "posizioni": {
   "SP1.MI": {
-   "unita": 1.5049661677580415,
-   "prezzo": 9.711999893188477,
+   "unita": 1.5038660438516374,
+   "prezzo": 10.446000099182129,
    "ingresso": "2026-10-15"
   },
-  "BIOT.MI": {
-   "unita": 0.5453010426693656,
-   "prezzo": 14.392000198364258,
-   "ingresso": "2026-12-08"
-  },
-  "ISPY.MI": {
-   "unita": 0.15704713661421657,
-   "prezzo": 52.88999938964844,
-   "ingresso": "2026-12-08"
+  "LGEU.MI": {
+   "unita": 0.46060795426741524,
+   "prezzo": 22.834999084472656,
+   "ingresso": "2026-12-29"
   },
   "RTWO.MI": {
-   "unita": 0.17010261924017633,
-   "prezzo": 122.62999725341797,
+   "unita": 0.09136031004280724,
+   "prezzo": 124.2699966430664,
    "ingresso": "2026-12-22"
   },
   "LABL.MI": {
-   "unita": 0.8145404129805431,
-   "prezzo": 16.082000732421875,
+   "unita": 0.7280886228058612,
+   "prezzo": 16.736000061035156,
    "ingresso": "2026-12-22"
   },
   "LGJP.MI": {
-   "unita": 0.5255531104752791,
-   "prezzo": 18.233999252319336,
+   "unita": 0.48131263667688284,
+   "prezzo": 18.531999588012695,
    "ingresso": "2026-12-22"
   },
+  "ISPY.MI": {
+   "unita": 0.14589810660423233,
+   "prezzo": 57.38999938964844,
+   "ingresso": "2026-12-08"
+  },
+  "BIOT.MI": {
+   "unita": 0.5277574925008648,
+   "prezzo": 14.368000030517578,
+   "ingresso": "2026-12-08"
+  },
   "GLUG.MI": {
-   "unita": 0.39860711637385565,
-   "prezzo": 18.92799949645996,
+   "unita": 0.3983164201582905,
+   "prezzo": 19.351999282836914,
    "ingresso": "2026-12-01"
   },
-  "XEON.MI": {
-   "unita": 0.06746943095019056,
-   "prezzo": 151.1479034423828,
-   "ingresso": "2026-12-15"
+  "XML4.DE": {
+   "unita": 0.5116092093563602,
+   "prezzo": 24.584999084472656,
+   "ingresso": "2026-12-29"
   }
  },
  "ultimo_mensile": "2026-12",
@@ -145,9 +150,89 @@
    "IWMO.MI": 89.97,
    "VNGA80.MI": 97.29,
    "azione": "SETTIMANALE"
+  },
+  {
+   "data": "2026-12-29",
+   "dati_al": "2026-12-28",
+   "nav": 94.93,
+   "IWMO.MI": 91.67,
+   "VNGA80.MI": 99.16,
+   "azione": "SETTIMANALE"
   }
  ],
  "storico": [
+  {
+   "data": "2026-12-29",
+   "dati_al": "2026-12-28",
+   "azione": "SETTIMANALE",
+   "motivo": "scostamento di almeno 5 punti su LGEU.MI, RTWO.MI, XML4.DE",
+   "movimenti": [
+    {
+     "ticker": "BIOT.MI",
+     "nome": "L&G PHARMA BREAKTHROUGH UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 8.2,
+     "a": 8.0,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "ISPY.MI",
+     "nome": "L&G CYBER SECURITY UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 9.5,
+     "a": 8.8,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "LABL.MI",
+     "nome": "L&G Global Brands UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 14.4,
+     "a": 12.8,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "LGEU.MI",
+     "nome": "L&G EUROPE EX UK UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 11.1,
+     "motivo": "posizione 5 nella parte core"
+    },
+    {
+     "ticker": "LGJP.MI",
+     "nome": "L&G JAPAN EQUITY UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 10.3,
+     "a": 9.4,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "RTWO.MI",
+     "nome": "L&G Russell 2000 US Small Cap Quality UCITS ETF",
+     "azione": "RIDUCI",
+     "da": 22.3,
+     "a": 12.0,
+     "motivo": "settimanale"
+    },
+    {
+     "ticker": "XEON.MI",
+     "nome": "XEON.MI",
+     "azione": "ESCE",
+     "da": 10.7,
+     "a": 0.0,
+     "motivo": "riallocazione"
+    },
+    {
+     "ticker": "XML4.DE",
+     "nome": "L&G UK Equity UCITS ETF",
+     "azione": "ENTRA",
+     "da": 0.0,
+     "a": 13.2,
+     "motivo": "posizione 1 nella parte core"
+    }
+   ]
+  },
   {
    "data": "2026-12-22",
    "dati_al": "2026-12-17",
@@ -733,5 +818,5 @@
    ]
   }
  ],
- "ultima_esecuzione": "2026-12-22"
+ "ultima_esecuzione": "2026-12-29"
 }
